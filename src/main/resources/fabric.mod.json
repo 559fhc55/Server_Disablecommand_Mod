@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "disablecommand",
+	"version": "${version}",
+	"name": "Disable Command",
+	"description": "Server-side mod that disables the commands listed in config/disablecommand.txt for everyone, including operators, the console and command blocks.",
+	"authors": [
+		"Your Name"
+	],
+	"license": "CC0-1.0",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			"com.example.disablecommand.DisableCommandMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
